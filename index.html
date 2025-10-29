@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix - 현재 상영작</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">NETFLIX</h1>
+            <nav class="nav">
+                <a href="#" class="nav-link active">홈</a>
+                <a href="#" class="nav-link">영화</a>
+                <a href="#" class="nav-link">시리즈</a>
+                <a href="#" class="nav-link">최신 콘텐츠</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <h2 class="section-title">현재 상영 중인 영화</h2>
+            <div id="loading" class="loading">영화를 불러오는 중...</div>
+            <div id="error" class="error" style="display: none;"></div>
+            <div id="movies-container" class="movies-grid"></div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Netflix Clone. Powered by TMDB API</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
